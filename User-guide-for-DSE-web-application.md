@@ -15,11 +15,17 @@ Important notes for project creation:<br>
 * Annotator can analyze instance by looking at the source code, structural metrics, relationships graph and related instances.
 * Annotator fills the annotation form by selecting applicable heuristics, that were previously defined in the annotation schema (see _Annotation Schema CRUD_). Annotator can provide the reason for each applicable heuristic. Annotator can leave a note. Annotator chooses severity, that was previously defined in the annotation schema (see _Annotation Schema CRUD_). 
 
+6. [Automatic annotation](https://1drv.ms/u/s!ApFRm5XMF8KXhP0uj2BUYf13Dtw9aA?e=Hncx37) - DSE tool allows annotators to automate the annotation process by switching "Automatic annotation mode". When this mode is enabled, after the annotator annotates an instance, the DSE tool automatically switches the annotator to the next instance.
+
+7. [Analysis of annotated instances](https://1drv.ms/u/s!ApFRm5XMF8KXhP8R-dCQ5Rc5htJMiQ?e=iTkEBv) - DSE tool allows annotators to:<br>
+- Determine dataset instances that require further annotations - e.g., instances that do not have enough annotations (not annotated, or those annotated by a single annotator, or where there is no consensus for the final label)
+- Determine disagreeing annotations, where it is possible to see the completed annotation forms of annotators, and after the discussion of the annotators, the annotations should be changed so that the annotators agree.
+
+8. [Export draft dataset](https://1drv.ms/u/s!ApFRm5XMF8KXhYMczkgxVUSkHaHAEA?e=ZupcgU) - Each annotator can export their annotations (draft dataset). Draft dataset is exported as [.xlsx file](https://1drv.ms/u/s!ApFRm5XMF8KXhYMdgocXKQtaanH6Sg?e=4Z1RyC).
+
+9. 
 
 ***
-
-Determining dataset instances that require further annotations (e.g., those annotated by a single annotator or where there is no consensus for the final label).
-During annotation, it is possible to filter instances that do not have enough annotations, as well as instances that have disagreeing annotations. During the review of disagreeing annotations, it is possible to see the completed annotation forms of all annotators, and after the discussion of the annotators, the annotations should be changed so that the annotators agree.
 
 Calculating annotation consistency regarding code metrics for one or multiple annotators.
 For each project in the dataset, it is possible to check the consistency of the annotations:
