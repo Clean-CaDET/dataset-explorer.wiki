@@ -23,16 +23,4 @@ Important notes for project creation:<br>
 
 8. [Export draft dataset](https://1drv.ms/u/s!ApFRm5XMF8KXhYMczkgxVUSkHaHAEA?e=ZupcgU) - Each annotator can export their annotations (draft dataset). Draft dataset is exported as [.xlsx file](https://1drv.ms/u/s!ApFRm5XMF8KXhYMdgocXKQtaanH6Sg?e=4Z1RyC).
 
-9. 
-
-***
-
-Calculating annotation consistency regarding code metrics for one or multiple annotators.
-For each project in the dataset, it is possible to check the consistency of the annotations:
-- Calculating consistency for one annotator
-- Calculating code metrics significance for a single annotator
-- Calculating consistency between annotators
-- Calculating code metrics significance between annotators
-
-Exporting an annotated dataset to excel files.
-At any moment, it is possible to export a dataset, whereby all information related to existing annotations will be saved in an excel file.
+9. [Export complete dataset](https://1drv.ms/u/s!ApFRm5XMF8KXhYQDxy5Cug21lgH26w?e=rys8Np) - DSE allows annotators to export completely annotated dataset. Complete dataset is based on draft datasets from each annotator, so it is necessary to specify the path to the [text file](https://1drv.ms/u/s!ApFRm5XMF8KXhYQC8aJqArkuWQVx1Q?e=BKeLv4) which contains a list of those draft datasets. [Exported complete dataset](https://1drv.ms/u/s!ApFRm5XMF8KXhYQEW1BafdlEeKGdog?e=RkctRg) contains annotation files, heuristics files and metrics files.
