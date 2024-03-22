@@ -6,11 +6,20 @@ We will describe:
 3. Annotated dataset
 
 ## Annotation schema
+<div align="center">
+<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/d9104498-183a-4997-b8eb-078099e7208a" width="450px"><br>
+</div>
+<div align="center">
+<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/5c83f3ae-4b67-43d7-b2b0-c51efd3712ed" width="400px">
+</div>
 
 ## New dataset
-<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/eab663eb-69be-4c2b-94a2-f4a8703f2e47" width="1200px">
-<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/479f2924-052c-4a00-9532-dd5344b930ee" width="800px">
-
+<div align="center">
+<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/5fca44da-2ddf-4085-851e-d1da3df6f262" width="1200px">
+</div>
+<div align="center">
+<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/61c20b43-2206-4c80-9fbd-6add40bee2a3" width="800px">
+</div>
 
 
 
