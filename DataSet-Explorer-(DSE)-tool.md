@@ -8,10 +8,12 @@ We will describe functionalities, entities and their relationships for:
 3. Annotated dataset
 
 ## Annotation schema
-DSE tool allows users to define annotation schema, by creating code smells, heuristics and severities. They can also read, update and delete annotation schema entities (code smells, heuristics and severities). An illustrative example of this functionality can be seen in the image below:
+DSE tool allows users to define annotation schema, by creating code smells, heuristics and severities. User can create any number of code smells, heuristics and severities. They can also read, update and delete annotation schema entities (code smells, heuristics and severities). An activity diagram of this functionality (creating new code smells, heuristics and severities) can be seen below:
 <div align="center">
-<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/918a964b-ffef-4fe0-aacf-656863450bc6" width="350px">
+<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/6de48ae6-3ca5-41c4-8566-c3c4a990ad45" width="600px">
 </div>
+
+
 Annotation schema entities and their relationships can be examined on the class diagram bellow:<br>
 <div align="center">
 <br>
@@ -23,7 +25,7 @@ Watch a [video](https://youtu.be/SDvz0ctul8M) demonstrating these functionalitie
 ## New dataset
 DSE tool allows users to create, read, update and delete datasets. While creating the dataset, the user can select code smells that were previously created within the annotation schema. After creating a dataset, DSE tool allows users to add projects to dataset*. Users can also read, update and delete projects within the dataset. An illustrative example of this functionality can be seen in the image below:
 <div align="center">
-<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/5fca44da-2ddf-4085-851e-d1da3df6f262" width="1000px">
+<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/b164ee8e-aa5f-41c8-9f4b-821164b4cbd3" width="1000px">
 </div>
 Dataset entities and their relationships can be examined on the class diagram bellow:<br><br>
 <div align="center">
