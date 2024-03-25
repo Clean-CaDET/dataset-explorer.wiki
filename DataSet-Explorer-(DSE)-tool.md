@@ -10,7 +10,7 @@ We will describe functionalities, entities and their relationships for:
 ## Annotation schema
 DSE tool allows users to define annotation schema, by creating code smells, heuristics and severities. They can also read, update and delete annotation schema entities (code smells, heuristics and severities). An illustrative example of this functionality can be seen in the image below:
 <div align="center">
-<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/5c83f3ae-4b67-43d7-b2b0-c51efd3712ed" width="350px">
+<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/918a964b-ffef-4fe0-aacf-656863450bc6" width="350px">
 </div>
 Annotation schema entities and their relationships can be examined on the class diagram bellow:<br>
 <div align="center">
@@ -37,4 +37,11 @@ Watch a [video](https://youtu.be/FKn39jlk_Ak) demonstrating the dataset function
 
 
 ## Annotated dataset
+<div align="center">
+<img src="" width="600px">
+</div>
+Annotation related entities and their relationships can be examined on the class diagram bellow:<br><br>
+<div align="center">
+<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/41bd8c84-1284-4170-9e0d-9a3c87c478f2" width="600px">
+</div>
 
