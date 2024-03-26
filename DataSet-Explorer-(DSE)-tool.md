@@ -2,17 +2,17 @@ In this section, we will present the DataSet Explorer functionalities. We will d
 <br>
 We also aim to provide a clear understanding of our software by presenting class diagrams showing entities and their relationships. By understanding these entities and their relationships, users and developers can better customize DataSet Explorer to fit their needs and integrate it with other software or systems.
 
-We will describe functionalities, entities and their relationships for:
+We will describe functionalities, entities and their relationships regarding:
 1. Annotation schema
 2. New dataset
 3. Annotated dataset
 
 ## Annotation schema
+### CRUD (create, read, update, delete) functionalities
 DSE tool allows users to define annotation schema, by creating code smells, heuristics for each code smell, and severities for each code smell. User can create any number of code smells, heuristics and severities. They can also read, update and delete annotation schema entities (code smells, heuristics and severities). An activity diagram of this functionality (creating new code smells, heuristics and severities) can be seen below:
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/6de48ae6-3ca5-41c4-8566-c3c4a990ad45" width="600px">
 </div>
-
 
 Annotation schema entities and their relationships can be examined on the class diagram bellow:<br>
 <div align="center">
@@ -22,7 +22,13 @@ Annotation schema entities and their relationships can be examined on the class 
 
 Watch a [video](https://youtu.be/SDvz0ctul8M) demonstrating these functionalities.
 
+### Search and filter functionalities
+DSE tool allows users to search code smells and their heuristics and severities. Secondly, users can filter code smells by code snippet type (function/class). 
+
+Watch a [video](https://youtu.be/aBDZyxvQmz0) demonstrating these functionalities.
+
 ## New dataset
+### CRUD (create, read, update, delete) functionalities
 DSE tool allows users to create, read, update and delete datasets. After creating an empty dataset, DSE tool allows users to add projects to dataset*. Users can also read, update and delete projects within the dataset. An activity diagram of this functionality (creating new dataset and adding projects) can be seen below:
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/f4b3beb5-177f-43ed-b056-85ed176c8bdb" width="500px">
@@ -40,10 +46,12 @@ _*Adding projects to dataset: Users must provide URL to GitHub repository contai
 
 Watch a [video](https://youtu.be/FKn39jlk_Ak) demonstrating the dataset functionalities, and a [video](https://youtu.be/TVb9BjpGQl4) demonstrating the project functionalities.<br>
 
-
+### Search and filter functionalities
+// TODO
 
 ## Annotated dataset
-DSE tool allows users to annotate datasets. The user choose project within the dataset, group (gAfter creating an empty dataset, DSE tool allows users to add projects to dataset*. Users can also read, update and delete projects within the dataset. An activity diagram of this functionality (creating new dataset and adding projects) can be seen below:
+### CRU (create, read, update) functionalities
+DSE tool allows users to annotate datasets. The user chooses the project within the dataset, group within the project, and instance within the group. The user analyzes the instance and fills the annotation form. Users can also read and update previously created annotations. An activity diagram of this functionality (annotating instances) can be seen below:
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/adf09a13-81a3-448d-ae9d-f9f0a00fb62b" width="600px">
 </div>
@@ -52,3 +60,18 @@ Annotation related entities and their relationships can be examined on the class
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/41bd8c84-1284-4170-9e0d-9a3c87c478f2" width="600px">
 </div>
 
+Watch a [video](https://youtu.be/Eg7fXzzLoUs) demonstrating the annotation functionalities.
+
+### Automatic annotation
+DSE tool allows users to automate the annotation process by switching "Automatic annotation mode". When this mode is enabled, after the annotator annotates an instance, the DSE tool automatically switches the annotator to the next instance.<br><br>
+Watch a [video](https://youtu.be/uXYXfPGrzRQ) demonstrating this functionality.
+
+### Analysis of annotated dataset
+DSE tool allows annotators to:
+- Determine dataset instances that require further annotations - e.g., instances that do not have enough annotations (not annotated, or those annotated by a single annotator, or where there is no consensus for the final label)
+- Determine disagreeing annotations, where it is possible to see the completed annotation forms of annotators, and after the discussion of the annotators, the annotations should be changed so that the annotators agree.
+
+Watch a [video](https://youtu.be/4LJyaqBpK1w) demonstrating these functionalities.
+
+### Exporting dataset
+Each annotator can export their annotations (draft dataset). Draft dataset is exported as .xlsx file. Watch a [video](https://youtu.be/MbtZHn1EGQs) demonstrating this functionality. Example of .xlsx file can be found [here](https://youtu.be/MsbZMYnvwOE).
