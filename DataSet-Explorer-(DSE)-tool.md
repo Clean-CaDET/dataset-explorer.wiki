@@ -8,7 +8,7 @@ We will describe functionalities, entities and their relationships for:
 3. Annotated dataset
 
 ## Annotation schema
-DSE tool allows users to define annotation schema, by creating code smells, heuristics and severities. User can create any number of code smells, heuristics and severities. They can also read, update and delete annotation schema entities (code smells, heuristics and severities). An activity diagram of this functionality (creating new code smells, heuristics and severities) can be seen below:
+DSE tool allows users to define annotation schema, by creating code smells, heuristics for each code smell, and severities for each code smell. User can create any number of code smells, heuristics and severities. They can also read, update and delete annotation schema entities (code smells, heuristics and severities). An activity diagram of this functionality (creating new code smells, heuristics and severities) can be seen below:
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/6de48ae6-3ca5-41c4-8566-c3c4a990ad45" width="600px">
 </div>
@@ -23,13 +23,17 @@ Annotation schema entities and their relationships can be examined on the class 
 Watch a [video](https://youtu.be/SDvz0ctul8M) demonstrating these functionalities.
 
 ## New dataset
-DSE tool allows users to create, read, update and delete datasets. While creating the dataset, the user can select code smells that were previously created within the annotation schema. After creating a dataset, DSE tool allows users to add projects to dataset*. Users can also read, update and delete projects within the dataset. An illustrative example of this functionality can be seen in the image below:
+DSE tool allows users to create, read, update and delete datasets. After creating an empty dataset, DSE tool allows users to add projects to dataset*. Users can also read, update and delete projects within the dataset. An activity diagram of this functionality (creating new dataset and adding projects) can be seen below:
 <div align="center">
-<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/b164ee8e-aa5f-41c8-9f4b-821164b4cbd3" width="1000px">
+<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/f4b3beb5-177f-43ed-b056-85ed176c8bdb" width="500px">
 </div>
 Dataset entities and their relationships can be examined on the class diagram bellow:<br><br>
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/61c20b43-2206-4c80-9fbd-6add40bee2a3" width="600px">
+</div>
+Since the dataset can contain several code smells, the tool will divide the instances within project into several groups - a group for each code smell that is selected for the dataset. This group is represented by SmellCandidateInstances class. Example: User created dataset for two code smells - Long Method and Large Class. User adds projects to the dataset. The tool creates two groups (one group for Long Method and one group for Large Class code smell) and assigns instances to these groups:
+<div align="center">
+<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/bb97cd1c-8657-4850-a642-642b5372fe60" width="1000px">
 </div>
 
 _*Adding projects to dataset: Users must provide URL to GitHub repository containing '....../tree/commit'. The tool will process the project and provide instances (functions/classes) to be annotated. Users can specify the folders to be ignored by the tool. Instances from the specified folder will not be processed. Users can specify the percentage or number of instances to be processed by the tool (default setting is 100% percentage). Users can set the metric filters to filter the instances that the tool will process. The tool provides the list of metrics for each code smell chosen when creating the dataset. User sets MIN and/or MAX values for chosen metrics. The tool will process instances that satisfy the given filters. For example, the user does not want to annotate instances shorter than 10 lines of code, so he can specify a filter where the MIN value for the number of lines of code is set to 10. After the project is processed, the user will see the instances to be annotated for each code smell._
@@ -39,8 +43,9 @@ Watch a [video](https://youtu.be/FKn39jlk_Ak) demonstrating the dataset function
 
 
 ## Annotated dataset
+DSE tool allows users to annotate datasets. The user choose project within the dataset, group (gAfter creating an empty dataset, DSE tool allows users to add projects to dataset*. Users can also read, update and delete projects within the dataset. An activity diagram of this functionality (creating new dataset and adding projects) can be seen below:
 <div align="center">
-<img src="" width="600px">
+<img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/adf09a13-81a3-448d-ae9d-f9f0a00fb62b" width="600px">
 </div>
 Annotation related entities and their relationships can be examined on the class diagram bellow:<br><br>
 <div align="center">
