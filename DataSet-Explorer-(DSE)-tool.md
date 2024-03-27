@@ -1,8 +1,8 @@
-In this section, we will present the DataSet Explorer functionalities. We will describe the most important functionalities, providing examples and demo videos.<br>
+In this section, we will present the DataSet Explorer functionalities. We will describe the most important functionalities and present activity diagrams to provide better understanding of these functionalities. We will also provide videos demonstrating the functionalities.<br>
 <br>
-We also aim to provide a clear understanding of our software by presenting class diagrams showing entities and their relationships. By understanding these entities and their relationships, users and developers can better customize DataSet Explorer to fit their needs and integrate it with other software or systems.
+Secondly, we aim to provide a clear understanding of our software by presenting class diagrams showing entities and their relationships. By understanding these entities and their relationships, users and developers can better customize DataSet Explorer to fit their needs and integrate it with other software or systems.
 
-We will describe functionalities, entities and their relationships regarding:
+Functionalities are divided into the following sections:
 1. Annotation schema
 2. New dataset
 3. Annotated dataset
@@ -67,14 +67,22 @@ Watch a [video](https://youtu.be/Eg7fXzzLoUs) demonstrating the annotation funct
 DSE tool allows users to automate the annotation process by switching "Automatic annotation mode". When this mode is enabled, after the annotator annotates an instance, the DSE tool automatically switches the annotator to the next instance.<br><br>
 Watch a [video](https://youtu.be/uXYXfPGrzRQ) demonstrating this functionality.
 
-### 3.3 Analysis of annotated dataset
+### 3.3 Search and filter
+DSE tool allows users to filter annotated instances. The user can filter instances based on several filters:
+- whether instances are annotated or not
+- what severity was assigned
+- whether the annotator left the note or not
+
+Watch a [video]() demonstrating these functionalities. // TO DO
+
+### 3.4 Analysis of annotated dataset
 DSE tool allows annotators to:
 - Determine dataset instances that require further annotations - e.g., instances that do not have enough annotations (not annotated, or those annotated by a single annotator, or where there is no consensus for the final label)
 - Determine disagreeing annotations, where it is possible to see the completed annotation forms of annotators, and after the discussion of the annotators, the annotations should be changed so that the annotators agree.
 
 Watch a [video](https://youtu.be/4LJyaqBpK1w) demonstrating these functionalities.
 
-### 3.4 Exporting dataset
+### 3.5 Exporting dataset
 The dataset can be exported as draft version (while it is not yet fully annotated) and as complete version (when it is fully annotated):<br>
 
 1. Each annotator can export their annotations (draft dataset). Watch a [video](https://youtu.be/MbtZHn1EGQs) demonstrating this functionality.<br>Draft dataset is exported as .xlsx file. Example of .xlsx file can be found [here](https://youtu.be/MsbZMYnvwOE).
