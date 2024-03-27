@@ -64,28 +64,28 @@ Annotation related entities and their relationships can be examined on the class
 Watch a [video](https://youtu.be/Eg7fXzzLoUs) demonstrating the annotation functionalities.
 
 ### 3.2 Automatic annotation
-DSE tool allows users to automate the annotation process by switching "Automatic annotation mode". When this mode is enabled, after the annotator annotates an instance, the DSE tool automatically switches the annotator to the next instance.<br><br>
+DSE tool allows users to automate the annotation process by switching "Automatic annotation mode". When this mode is enabled, after the user annotates an instance, the DSE tool automatically switches the user to the next instance.<br><br>
 Watch a [video](https://youtu.be/uXYXfPGrzRQ) demonstrating this functionality.
 
 ### 3.3 Search and filter
 DSE tool allows users to filter annotated instances. The user can filter instances based on several filters:
 - whether instances are annotated or not
 - what severity was assigned
-- whether the annotator left the note or not
+- whether the user left the note or not
 
 Watch a [video]() demonstrating these functionalities. // TO DO
 
 ### 3.4 Analysis of annotated dataset
-DSE tool allows annotators to:
-- Determine dataset instances that require further annotations - e.g., instances that do not have enough annotations (not annotated, or those annotated by a single annotator, or where there is no consensus for the final label)
-- Determine disagreeing annotations, where it is possible to see the completed annotation forms of annotators, and after the discussion of the annotators, the annotations should be changed so that the annotators agree.
+DSE tool allows users to:
+- Determine dataset instances that require further annotations - e.g., instances that do not have enough annotations (not annotated, or those annotated by a single user, or where there is no consensus for the final label)
+- Determine disagreeing annotations, where it is possible to see the completed annotation forms of users, and after the discussion of the users, the annotations should be changed so that the users agree.
 
 Watch a [video](https://youtu.be/4LJyaqBpK1w) demonstrating these functionalities.
 
 ### 3.5 Exporting dataset
 The dataset can be exported as draft version (while it is not yet fully annotated) and as complete version (when it is fully annotated):<br>
 
-1. Each annotator can export their annotations (draft dataset). Watch a [video](https://youtu.be/MbtZHn1EGQs) demonstrating this functionality.<br>Draft dataset is exported as .xlsx file. Example of .xlsx file can be found [here](https://youtu.be/MsbZMYnvwOE).
+1. Each user can export their annotations (draft dataset). Watch a [video](https://youtu.be/MbtZHn1EGQs) demonstrating this functionality.<br>Draft dataset is exported as .xlsx file. Example of .xlsx file can be found [here](https://youtu.be/MsbZMYnvwOE).
 
-2. Annotators can export completely annotated dataset. Complete dataset is based on draft datasets from each annotator, so it is necessary to specify the path to the text file containing a list of those draft dataset. Check the example of such text file [here](https://youtu.be/pJTZhnfuAHY). The exported complete dataset contains annotation files, heuristics files and metrics files. Check the example of exported dataset [here](https://youtu.be/3r7hvsShX0s).<br>
+2. Users can export completely annotated dataset. Complete dataset is based on draft datasets from each user, so it is necessary to specify the path to the text file containing a list of those draft dataset. Check the example of such text file [here](https://youtu.be/pJTZhnfuAHY). The exported complete dataset contains annotation files, heuristics files and metrics files. Check the example of exported dataset [here](https://youtu.be/3r7hvsShX0s).<br>
 Watch a [video](https://youtu.be/Zw83-Tctxbo) demonstrating this functionality.
