@@ -1,6 +1,6 @@
-In this section, we will present the DataSet Explorer functionalities. We will describe the most important functionalities and present activity diagrams to provide better understanding of these functionalities. We will also provide videos demonstrating the functionalities.<br>
+In this section, we will present the DataSet Explorer functionalities. We will describe the most important functionalities and present activity diagrams to provide a better understanding of these functionalities. We will also provide videos demonstrating the functionalities.<br>
 <br>
-Secondly, we aim to provide a clear understanding of our software by presenting class diagrams showing entities and their relationships. By understanding these entities and their relationships, users and developers can better customize DataSet Explorer to fit their needs and integrate it with other software or systems.
+Secondly, we present class diagrams showing entities and their relationships. By understanding these entities and their relationships, users and developers can better customize DataSet Explorer to fit their needs and integrate it with other software or systems.
 
 Functionalities are divided into the following sections:
 1. Annotation schema
@@ -9,12 +9,12 @@ Functionalities are divided into the following sections:
 
 ## 1. Annotation schema
 ### 1.1 CRUD (create, read, update, delete)
-DSE tool allows users to define annotation schema, by creating code smells, heuristics for each code smell, and severities for each code smell. User can create any number of code smells, heuristics and severities. They can also read, update and delete annotation schema entities (code smells, heuristics and severities). An activity diagram of this functionality (creating new code smells, heuristics and severities) can be seen below:
+DSE tool allows users to define annotation schema by creating code smells, heuristics for each code smell, and severities for each code smell. Users can create any number of code smells, heuristics, and severities. They can also read, update, and delete annotation schema entities (code smells, heuristics, and severities). An activity diagram of CREATE functionality can be seen below:
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/6de48ae6-3ca5-41c4-8566-c3c4a990ad45" width="600px">
 </div>
 
-Annotation schema entities and their relationships can be examined on the class diagram bellow:<br>
+Annotation schema entities and their relationships can be examined in the class diagram below:<br>
 <div align="center">
 <br>
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/d9104498-183a-4997-b8eb-078099e7208a" width="350px"><br>
@@ -23,7 +23,7 @@ Annotation schema entities and their relationships can be examined on the class 
 Watch a [video](https://youtu.be/SDvz0ctul8M) demonstrating these functionalities.
 
 ### 1.2 Search and filter
-DSE tool allows users to search code smells and their heuristics and severities. Secondly, users can filter code smells by code snippet type (function/class). 
+The DSE tool allows users to search code smells and heuristics based on names. Users can also search severities based on values. Next, users can filter code smells by code snippet type.
 
 Watch a [video](https://youtu.be/aBDZyxvQmz0) demonstrating these functionalities.
 
@@ -33,7 +33,7 @@ DSE tool allows users to create, read, update and delete datasets. After creatin
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/f4b3beb5-177f-43ed-b056-85ed176c8bdb" width="500px">
 </div>
-Dataset entities and their relationships can be examined on the class diagram bellow:<br><br>
+Dataset entities and their relationships can be examined in the class diagram below:<br><br>
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/61c20b43-2206-4c80-9fbd-6add40bee2a3" width="600px">
 </div>
@@ -56,7 +56,7 @@ DSE tool allows users to annotate datasets. The user chooses the project within 
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/adf09a13-81a3-448d-ae9d-f9f0a00fb62b" width="600px">
 </div>
-Annotation related entities and their relationships can be examined on the class diagram bellow:<br><br>
+Annotation related entities and their relationships can be examined in the class diagram below:<br><br>
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/41bd8c84-1284-4170-9e0d-9a3c87c478f2" width="600px">
 </div>
