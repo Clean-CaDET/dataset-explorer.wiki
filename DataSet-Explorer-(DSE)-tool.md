@@ -25,7 +25,7 @@ Watch a [video](https://youtu.be/Tzc0Gv4c7oI?si=899-kChTpktEE8Ls) demonstrating 
 ### 1.2 Search and filter
 The DSE tool allows users to search code smells and heuristics based on names. Users can also search severities based on values. Next, users can filter code smells by code snippet type.
 
-Watch a [video](https://youtu.be/aBDZyxvQmz0) demonstrating these functionalities.
+Watch a [video](https://youtu.be/yPS_JDZ8ewQ) demonstrating these functionalities.
 
 ## 2. New dataset
 ### 2.1 CRUD (create, read, update, delete)
@@ -44,7 +44,7 @@ Since the dataset can contain several code smells, the tool will divide the inst
 
 _*Adding projects to a dataset: Users must provide a URL to the GitHub repository containing '....../tree/commit'. The tool will process the project and provide instances (functions/classes) to be annotated. Users can specify the folders to be ignored by the tool. Instances from the specified folder will not be processed. Users can specify the percentage or number of instances to be processed by the tool (default setting is 100% percentage). Users can set the metric filters to filter the instances that the tool will process. The tool provides the list of metrics for each code smell chosen when creating the dataset. The user sets MIN and (or) MAX values for chosen metrics. The tool will process instances that satisfy the given filters. For example, the user does not want to annotate instances shorter than 10 lines of code, so he can specify a filter where the MIN value for the number of lines of code is set to 10._
 
-Watch a [video](https://youtu.be/FKn39jlk_Ak) demonstrating the dataset functionalities, and a [video](https://youtu.be/TVb9BjpGQl4) demonstrating the project functionalities.<br>
+**WATCH A [VIDEO](https://youtu.be/WFFYSdDnyR4) DEMONSTRATING THESE FUNCTIONALITIES.**
 
 ### 2.2 Search and filter
 DSE tool allows users to search datasets, projects, and instances. It also allows users to filter instances based on group. For example, the user created a dataset for two code smells: Long Method and Large Class. The tool created two groups (a group for Long Method and a group for Large Class code smell) and assigned instances to them. Filtering by group will display only instances that belong to that group.<br>
