@@ -9,7 +9,7 @@ Functionalities are divided into the following sections:
 
 ## 1. Annotation schema
 ### 1.1 CRUD (create, read, update, delete)
-DSE tool allows users to define annotation schema by creating code smells, heuristics for each code smell, and severities for each code smell. Users can create any number of code smells, heuristics, and severities. They can also read, update, and delete annotation schema entities (code smells, heuristics, and severities). An activity diagram of CREATE functionality can be seen below:
+DSE tool allows users to define annotation schema by creating code smells, heuristics and severities for each code smell. Users can create any number of code smells, heuristics, and severities. They can also read, update, and delete annotation schema entities (code smells, heuristics, and severities). An activity diagram of CREATE functionality can be seen below:
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/6de48ae6-3ca5-41c4-8566-c3c4a990ad45" width="600px">
 </div>
