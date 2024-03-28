@@ -20,7 +20,7 @@ Annotation schema entities and their relationships can be examined in the class 
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/d9104498-183a-4997-b8eb-078099e7208a" width="350px"><br>
 </div>
 
-Watch a [video](https://youtu.be/SDvz0ctul8M) demonstrating these functionalities.
+Watch a [video](https://youtu.be/Tzc0Gv4c7oI?si=899-kChTpktEE8Ls) demonstrating these functionalities.
 
 ### 1.2 Search and filter
 The DSE tool allows users to search code smells and heuristics based on names. Users can also search severities based on values. Next, users can filter code smells by code snippet type.
