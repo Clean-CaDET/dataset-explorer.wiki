@@ -5,7 +5,7 @@ Secondly, we present class diagrams showing entities and their relationships. By
 Functionalities are divided into the following sections:
 1. Annotation schema
 2. New dataset
-3. Annotated dataset
+3. Annotations
 
 ## 1. Annotation schema
 ### 1.1 CRUD (create, read, update, delete)
@@ -20,16 +20,16 @@ Annotation schema entities and their relationships can be examined in the class 
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/d9104498-183a-4997-b8eb-078099e7208a" width="350px"><br>
 </div>
 
-Watch a [video](https://youtu.be/Tzc0Gv4c7oI?si=899-kChTpktEE8Ls) demonstrating these functionalities.
+**WATCH A [VIDEO](https://youtu.be/Tzc0Gv4c7oI?si=899-kChTpktEE8Ls) DEMONSTRATING THESE FUNCTIONALITIES.**
 
 ### 1.2 Search and filter
 The DSE tool allows users to search code smells and heuristics based on names. Users can also search severities based on values. Next, users can filter code smells by code snippet type.
 
-Watch a [video](https://youtu.be/yPS_JDZ8ewQ) demonstrating these functionalities.
+**WATCH A [VIDEO](https://youtu.be/yPS_JDZ8ewQ) DEMONSTRATING THESE FUNCTIONALITIES.**
 
 ## 2. New dataset
 ### 2.1 CRUD (create, read, update, delete)
-The DSE tool allows users to create, read, update, and delete datasets. After creating an empty dataset, the tool allows users to add projects to the dataset*. Users can also read, update, and delete projects within the dataset. Below is an activity diagram of CREATE functionalities:
+The DSE tool allows users to create, read, update, and delete datasets. After creating an empty dataset, the tool allows users to add projects to the dataset*. Users can also read, update, and delete projects within the dataset. Below is an activity diagram of CREATE functionality:
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/f4b3beb5-177f-43ed-b056-85ed176c8bdb" width="500px">
 </div>
@@ -42,17 +42,15 @@ Since the dataset can contain several code smells, the tool will divide the inst
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/bb97cd1c-8657-4850-a642-642b5372fe60" width="1000px">
 </div>
 
-_*Adding projects to a dataset: Users must provide a URL to the GitHub repository containing '....../tree/commit'. The tool will process the project and provide instances (functions/classes) to be annotated. Users can specify the folders to be ignored by the tool. Instances from the specified folder will not be processed. Users can specify the percentage or number of instances to be processed by the tool (default setting is 100% percentage). Users can set the metric filters to filter the instances that the tool will process. The tool provides the list of metrics for each code smell chosen when creating the dataset. The user sets MIN and (or) MAX values for chosen metrics. The tool will process instances that satisfy the given filters. For example, the user does not want to annotate instances shorter than 10 lines of code, so he can specify a filter where the MIN value for the number of lines of code is set to 10._
-
-**WATCH A [VIDEO](https://youtu.be/WFFYSdDnyR4) DEMONSTRATING THESE FUNCTIONALITIES.**
+<br>**WATCH A [VIDEO](https://youtu.be/WFFYSdDnyR4) DEMONSTRATING THESE FUNCTIONALITIES.**
 
 ### 2.2 Search and filter
-DSE tool allows users to search datasets, projects, and instances. It also allows users to filter instances based on group. For example, the user created a dataset for two code smells: Long Method and Large Class. The tool created two groups (a group for Long Method and a group for Large Class code smell) and assigned instances to them. Filtering by group will display only instances that belong to that group.<br>
-Watch a [video](https://youtu.be/oCX9_pJDebY) demonstrating these functionalities.
+DSE tool allows users to search datasets, projects, and instances. It also allows users to filter instances based on group. For example, the user created a dataset for two code smells: Long Method and Large Class. The tool created two groups (a group for Long Method and a group for Large Class code smell) and assigned instances to them. Filtering by group will display only instances that belong to that group.<br><br>
+**WATCH A [VIDEO](https://youtu.be/PEzblUDMT1g) DEMONSTRATING THESE FUNCTIONALITIES.**
 
-## 3. Annotated dataset
+## 3. Annotations
 ### 3.1 CRU (create, read, update)
-DSE tool allows users to annotate datasets. The user chooses the project within the dataset, the group within the project, and the instance within the group. The user analyzes the instance and fills in the annotation form. Users can also read and update previously created annotations. An activity diagram of this functionality (annotating instances) can be seen below:
+DSE tool allows users to annotate datasets. The user chooses the project within the dataset, the group within the project, and the instance within the group. The user analyzes the instance and fills in the annotation form. Users can also read and update previously created annotations. An activity diagram of CREATE functionality can be seen below:
 <div align="center">
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/adf09a13-81a3-448d-ae9d-f9f0a00fb62b" width="600px">
 </div>
@@ -61,21 +59,21 @@ Annotation related entities and their relationships can be examined in the class
 <img src="https://github.com/Clean-CaDET/dataset-explorer/assets/15254876/41bd8c84-1284-4170-9e0d-9a3c87c478f2" width="600px">
 </div>
 
-Watch a [video](https://youtu.be/Eg7fXzzLoUs) demonstrating the annotation functionalities.
+**WATCH A [VIDEO](https://youtu.be/68AQ47jwXLE) DEMONSTRATING THESE FUNCTIONALITIES.**
 
-### 3.2 Automatic annotation
+### 3.2 Automatic annotation mode
 DSE tool allows users to automate the annotation process by switching to "Automatic annotation mode". When this mode is enabled, the DSE tool automatically switches the user to the next instance after the user annotates an instance.<br><br>
-Watch a [video](https://youtu.be/uXYXfPGrzRQ) demonstrating this functionality.
+**WATCH A [VIDEO](https://youtu.be/HSfDEgjBvE0) DEMONSTRATING THIS FUNCTIONALITY.**
 
-### 3.3 Search and filter
+### 3.3 Filter
 DSE tool allows users to filter annotated instances. The user can filter instances based on several filters:
 - whether instances are annotated or not
 - what severity was assigned
 - whether the user left the note or not
 
-Watch a [video]() demonstrating these functionalities. // TO DO
+**WATCH A [VIDEO](https://youtu.be/NFjD5u2ysXo) DEMONSTRATING THIS FUNCTIONALITY.**
 
-### 3.4 Analysis of annotated dataset
+### 3.4 Annotations analysis
 DSE tool allows users to determine instances requiring further annotation. These include:
 - instances without any annotations
 - instances annotated by a single user
@@ -83,17 +81,16 @@ DSE tool allows users to determine instances requiring further annotation. These
 
 DSE tool allows users to determine fully annotated instances (all annotators annotated the instance) with disagreeing annotations. For such instances, users can see the completed annotation forms of other users. After the users have discussed the instance, the annotations should be changed to make a consensus.
 
-Watch a [video](https://youtu.be/4LJyaqBpK1w) demonstrating these functionalities.
+**WATCH A [VIDEO](https://youtu.be/sf9thIzGXHI) DEMONSTRATING THESE FUNCTIONALITIES.**
 
-### 3.5 Exporting dataset
+### 3.5 Exporting annotated dataset
 The dataset can be exported in several ways:<br>
 
-1. The user can export their annotations (draft dataset) at any time, regardless of whether he has annotated all instances. Watch a [video](https://youtu.be/MbtZHn1EGQs) demonstrating this functionality.<br>The draft dataset is exported as a .xlsx file. An example of the exported draft dataset can be found [here](https://youtu.be/MsbZMYnvwOE).
+1. The user can export their annotations (draft dataset) at any time, regardless of whether he has annotated all instances.<br><br>
 
-2. The user can export a completely annotated dataset. The complete dataset contains annotations from all users. The exportation is based on draft datasets previously exported by each user, so it is necessary to specify the path to the text file containing a list of those draft datasets. Check the example of such a file [here](https://youtu.be/pJTZhnfuAHY). The exported complete dataset contains the following:
+2. The user can export a completely annotated dataset, which means that at least two annotators annotated each instance. The exportation is based on draft datasets previously exported by each user, so it is necessary to specify the path to the text file containing a list of those draft datasets. The exported complete dataset contains the following:
 - Annotation files containing annotations of all users for each instance, and the final annotation obtained using the majority vote algorithm
 - Heuristics files containing heuristics marked as applicable by each user for each instance
 - Metrics files containing values of structural metrics for each instance
 
-Check the example of exported dataset [here](https://youtu.be/3r7hvsShX0s).<br>
-Watch a [video](https://youtu.be/Zw83-Tctxbo) demonstrating this functionality.
+**WATCH A [VIDEO](https://youtu.be/jsaJ5wVWtO4) DEMONSTRATING THESE FUNCTIONALITIES.**
