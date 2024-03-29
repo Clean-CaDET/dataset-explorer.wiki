@@ -1,4 +1,4 @@
-In this section, we will present the DataSet Explorer functionalities. We will describe the most important functionalities and present activity diagrams to provide a better understanding of these functionalities. We will also provide videos demonstrating the functionalities.<br>
+In this section, we will present the DataSet Explorer functionalities. We will describe the most important functionalities and present activity diagrams to provide a better understanding of these functionalities. We will also provide videos demonstrating the functionalities. The playlist with all the videos can be found [here](https://youtube.com/playlist?list=PLOXMk-hlotHGGoyNgCEk285CQkUEUNCAW&si=pJEz4B9TQ-g4-zFj).<br>
 <br>
 Secondly, we present class diagrams showing entities and their relationships. By understanding these entities and their relationships, users and developers can better customize DataSet Explorer to fit their needs and integrate it with other software or systems.
 
